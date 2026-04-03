@@ -1,325 +1,622 @@
 ========================================
-Training ANN_bn16
+architecture_1  |  Training ANN_bn32
 ========================================
-Epoch   1/30 | Train: 0.04012 | Test: 0.02229
-Epoch   2/30 | Train: 0.01914 | Test: 0.01781
-Epoch   3/30 | Train: 0.01657 | Test: 0.01618
-Epoch   4/30 | Train: 0.01533 | Test: 0.01520
-Epoch   5/30 | Train: 0.01452 | Test: 0.01453
-Epoch   6/30 | Train: 0.01391 | Test: 0.01422
-Epoch   7/30 | Train: 0.01347 | Test: 0.01377
-Epoch   8/30 | Train: 0.01310 | Test: 0.01348
-Epoch   9/30 | Train: 0.01278 | Test: 0.01318
-Epoch  10/30 | Train: 0.01253 | Test: 0.01297
-Epoch  11/30 | Train: 0.01230 | Test: 0.01279
-Epoch  12/30 | Train: 0.01211 | Test: 0.01251
-Epoch  13/30 | Train: 0.01193 | Test: 0.01246
-Epoch  14/30 | Train: 0.01178 | Test: 0.01237
-Epoch  15/30 | Train: 0.01164 | Test: 0.01232
-Epoch  16/30 | Train: 0.01152 | Test: 0.01228
-Epoch  17/30 | Train: 0.01141 | Test: 0.01211
-Epoch  18/30 | Train: 0.01130 | Test: 0.01201
-Epoch  19/30 | Train: 0.01121 | Test: 0.01184
-Epoch  20/30 | Train: 0.01111 | Test: 0.01184
-Epoch  21/30 | Train: 0.01103 | Test: 0.01186
-Epoch  22/30 | Train: 0.01094 | Test: 0.01170
-Epoch  23/30 | Train: 0.01088 | Test: 0.01159
-Epoch  24/30 | Train: 0.01082 | Test: 0.01158
-Epoch  25/30 | Train: 0.01075 | Test: 0.01161
-Epoch  26/30 | Train: 0.01068 | Test: 0.01158
-Epoch  27/30 | Train: 0.01063 | Test: 0.01146
-Epoch  28/30 | Train: 0.01057 | Test: 0.01161
-Epoch  29/30 | Train: 0.01054 | Test: 0.01141
-Epoch  30/30 | Train: 0.01047 | Test: 0.01138
-Saved: plots/ANN_bn16_loss.png
-Saved: plots/ANN_bn16_recon.png
-C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:121: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+Epoch   1/30 | Train: 0.03766 | Test: 0.01810
+Epoch   2/30 | Train: 0.01457 | Test: 0.01255
+Epoch   3/30 | Train: 0.01092 | Test: 0.01012
+Epoch   4/30 | Train: 0.00927 | Test: 0.00895
+Epoch   5/30 | Train: 0.00840 | Test: 0.00828
+Epoch   6/30 | Train: 0.00779 | Test: 0.00778
+Epoch   7/30 | Train: 0.00733 | Test: 0.00744
+Epoch   8/30 | Train: 0.00692 | Test: 0.00698
+Epoch   9/30 | Train: 0.00663 | Test: 0.00671
+Epoch  10/30 | Train: 0.00643 | Test: 0.00688
+Epoch  11/30 | Train: 0.00629 | Test: 0.00655
+Epoch  12/30 | Train: 0.00615 | Test: 0.00669
+Epoch  13/30 | Train: 0.00606 | Test: 0.00649
+Epoch  14/30 | Train: 0.00597 | Test: 0.00636
+Epoch  15/30 | Train: 0.00589 | Test: 0.00611
+Epoch  16/30 | Train: 0.00582 | Test: 0.00613
+Epoch  17/30 | Train: 0.00575 | Test: 0.00618
+Epoch  18/30 | Train: 0.00570 | Test: 0.00604
+Epoch  19/30 | Train: 0.00565 | Test: 0.00602
+Epoch  20/30 | Train: 0.00560 | Test: 0.00601
+Epoch  21/30 | Train: 0.00556 | Test: 0.00614
+Epoch  22/30 | Train: 0.00552 | Test: 0.00604
+Epoch  23/30 | Train: 0.00548 | Test: 0.00592
+Epoch  24/30 | Train: 0.00544 | Test: 0.00587
+Epoch  25/30 | Train: 0.00542 | Test: 0.00602
+Epoch  26/30 | Train: 0.00538 | Test: 0.00584
+Epoch  27/30 | Train: 0.00535 | Test: 0.00577
+Epoch  28/30 | Train: 0.00531 | Test: 0.00579
+Epoch  29/30 | Train: 0.00530 | Test: 0.00573
+Epoch  30/30 | Train: 0.00526 | Test: 0.00564
+Saved: plots\architecture_1\ANN_bn32_loss.png
+Saved: plots\architecture_1\ANN_bn32_recon.png
+C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:96: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
   plt.tight_layout()
-Saved: plots/ANN_bn16_error_heatmap.png
-Saved: plots/ANN_bn16_latent_pca.png
+Saved: plots\architecture_1\ANN_bn32_error_heatmap.png
+Saved: plots\architecture_1\ANN_bn32_latent_ops.png
 
 ========================================
-Training CNN_bn16
+architecture_1  |  Training CNN_bn32
 ========================================
-Epoch   1/30 | Train: 0.04703 | Test: 0.02768
-Epoch   2/30 | Train: 0.02557 | Test: 0.02414
-Epoch   3/30 | Train: 0.02294 | Test: 0.02208
-Epoch   4/30 | Train: 0.02140 | Test: 0.02088
-Epoch   5/30 | Train: 0.02031 | Test: 0.01999
-Epoch   6/30 | Train: 0.01947 | Test: 0.01935
-Epoch   7/30 | Train: 0.01881 | Test: 0.01864
-Epoch   8/30 | Train: 0.01824 | Test: 0.01813
-Epoch   9/30 | Train: 0.01778 | Test: 0.01775
-Epoch  10/30 | Train: 0.01740 | Test: 0.01740
-Epoch  11/30 | Train: 0.01710 | Test: 0.01704
-Epoch  12/30 | Train: 0.01683 | Test: 0.01689
-Epoch  13/30 | Train: 0.01660 | Test: 0.01673
-Epoch  14/30 | Train: 0.01639 | Test: 0.01641
-Epoch  15/30 | Train: 0.01621 | Test: 0.01627
-Epoch  16/30 | Train: 0.01606 | Test: 0.01626
-Epoch  17/30 | Train: 0.01592 | Test: 0.01606
-Epoch  18/30 | Train: 0.01580 | Test: 0.01593
-Epoch  19/30 | Train: 0.01569 | Test: 0.01585
-Epoch  20/30 | Train: 0.01558 | Test: 0.01578
-Epoch  21/30 | Train: 0.01548 | Test: 0.01577
-Epoch  22/30 | Train: 0.01538 | Test: 0.01548
-Epoch  23/30 | Train: 0.01530 | Test: 0.01545
-Epoch  24/30 | Train: 0.01521 | Test: 0.01534
-Epoch  25/30 | Train: 0.01514 | Test: 0.01539
-Epoch  26/30 | Train: 0.01506 | Test: 0.01527
-Epoch  27/30 | Train: 0.01500 | Test: 0.01512
-Epoch  28/30 | Train: 0.01493 | Test: 0.01515
-Epoch  29/30 | Train: 0.01488 | Test: 0.01507
-Epoch  30/30 | Train: 0.01482 | Test: 0.01492
-Saved: plots/CNN_bn16_loss.png
-Saved: plots/CNN_bn16_recon.png
-C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:121: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
-  plt.tight_layout()
-Saved: plots/CNN_bn16_error_heatmap.png
-Saved: plots/CNN_bn16_latent_pca.png
+Epoch   1/30 | Train: 0.03116 | Test: 0.01375
+Epoch   2/30 | Train: 0.01193 | Test: 0.01084
+Epoch   3/30 | Train: 0.01002 | Test: 0.00956
+Epoch   4/30 | Train: 0.00902 | Test: 0.00879
+Epoch   5/30 | Train: 0.00843 | Test: 0.00831
+Epoch   6/30 | Train: 0.00802 | Test: 0.00796
+Epoch   7/30 | Train: 0.00771 | Test: 0.00769
+Epoch   8/30 | Train: 0.00746 | Test: 0.00753
+Epoch   9/30 | Train: 0.00725 | Test: 0.00731
+Epoch  10/30 | Train: 0.00707 | Test: 0.00718
+Epoch  11/30 | Train: 0.00694 | Test: 0.00699
+Epoch  12/30 | Train: 0.00682 | Test: 0.00692
+Epoch  13/30 | Train: 0.00672 | Test: 0.00682
+Epoch  14/30 | Train: 0.00663 | Test: 0.00674
+Epoch  15/30 | Train: 0.00656 | Test: 0.00667
+Epoch  16/30 | Train: 0.00649 | Test: 0.00656
+Epoch  17/30 | Train: 0.00643 | Test: 0.00656
+Epoch  18/30 | Train: 0.00637 | Test: 0.00648
+Epoch  19/30 | Train: 0.00633 | Test: 0.00645
+Epoch  20/30 | Train: 0.00628 | Test: 0.00638
+Epoch  21/30 | Train: 0.00623 | Test: 0.00635
+Epoch  22/30 | Train: 0.00619 | Test: 0.00632
+Epoch  23/30 | Train: 0.00615 | Test: 0.00632
+Epoch  24/30 | Train: 0.00612 | Test: 0.00627
+Epoch  25/30 | Train: 0.00609 | Test: 0.00622
+Epoch  26/30 | Train: 0.00606 | Test: 0.00619
+Epoch  27/30 | Train: 0.00603 | Test: 0.00623
+Epoch  28/30 | Train: 0.00601 | Test: 0.00615
+Epoch  29/30 | Train: 0.00598 | Test: 0.00613
+Epoch  30/30 | Train: 0.00596 | Test: 0.00609
+Saved: plots\architecture_1\CNN_bn32_loss.png
+Saved: plots\architecture_1\CNN_bn32_recon.png
+Saved: plots\architecture_1\CNN_bn32_error_heatmap.png
+Saved: plots\architecture_1\CNN_bn32_latent_ops.png
 
 ========================================
-Training ANN_bn32
+architecture_1  |  Training ANN_bn64
 ========================================
-Epoch   1/30 | Train: 0.03758 | Test: 0.01826
-Epoch   2/30 | Train: 0.01468 | Test: 0.01269
-Epoch   3/30 | Train: 0.01109 | Test: 0.01031
-Epoch   4/30 | Train: 0.00934 | Test: 0.00905
-Epoch   5/30 | Train: 0.00831 | Test: 0.00807
-Epoch   6/30 | Train: 0.00759 | Test: 0.00763
-Epoch   7/30 | Train: 0.00713 | Test: 0.00718
-Epoch   8/30 | Train: 0.00680 | Test: 0.00690
-Epoch   9/30 | Train: 0.00660 | Test: 0.00677
-Epoch  10/30 | Train: 0.00642 | Test: 0.00674
-Epoch  11/30 | Train: 0.00628 | Test: 0.00660
-Epoch  12/30 | Train: 0.00616 | Test: 0.00646
-Epoch  13/30 | Train: 0.00608 | Test: 0.00636
-Epoch  14/30 | Train: 0.00597 | Test: 0.00627
-Epoch  15/30 | Train: 0.00592 | Test: 0.00632
-Epoch  16/30 | Train: 0.00584 | Test: 0.00622
-Epoch  17/30 | Train: 0.00577 | Test: 0.00613
-Epoch  18/30 | Train: 0.00573 | Test: 0.00604
-Epoch  19/30 | Train: 0.00567 | Test: 0.00616
-Epoch  20/30 | Train: 0.00562 | Test: 0.00600
-Epoch  21/30 | Train: 0.00558 | Test: 0.00583
-Epoch  22/30 | Train: 0.00553 | Test: 0.00602
-Epoch  23/30 | Train: 0.00549 | Test: 0.00590
-Epoch  24/30 | Train: 0.00544 | Test: 0.00605
-Epoch  25/30 | Train: 0.00542 | Test: 0.00581
-Epoch  26/30 | Train: 0.00539 | Test: 0.00571
-Epoch  27/30 | Train: 0.00536 | Test: 0.00578
-Epoch  28/30 | Train: 0.00533 | Test: 0.00581
-Epoch  29/30 | Train: 0.00530 | Test: 0.00571
-Epoch  30/30 | Train: 0.00527 | Test: 0.00574
-Saved: plots/ANN_bn32_loss.png
-Saved: plots/ANN_bn32_recon.png
-C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:121: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
-  plt.tight_layout()
-Saved: plots/ANN_bn32_error_heatmap.png
-Saved: plots/ANN_bn32_latent_pca.png
+Epoch   1/30 | Train: 0.03804 | Test: 0.01765
+Epoch   2/30 | Train: 0.01383 | Test: 0.01164
+Epoch   3/30 | Train: 0.01012 | Test: 0.00942
+Epoch   4/30 | Train: 0.00840 | Test: 0.00827
+Epoch   5/30 | Train: 0.00740 | Test: 0.00728
+Epoch   6/30 | Train: 0.00676 | Test: 0.00678
+Epoch   7/30 | Train: 0.00627 | Test: 0.00630
+Epoch   8/30 | Train: 0.00589 | Test: 0.00617
+Epoch   9/30 | Train: 0.00554 | Test: 0.00561
+Epoch  10/30 | Train: 0.00525 | Test: 0.00534
+Epoch  11/30 | Train: 0.00499 | Test: 0.00534
+Epoch  12/30 | Train: 0.00477 | Test: 0.00486
+Epoch  13/30 | Train: 0.00457 | Test: 0.00489
+Epoch  14/30 | Train: 0.00442 | Test: 0.00460
+Epoch  15/30 | Train: 0.00427 | Test: 0.00439
+Epoch  16/30 | Train: 0.00413 | Test: 0.00436
+Epoch  17/30 | Train: 0.00399 | Test: 0.00419
+Epoch  18/30 | Train: 0.00390 | Test: 0.00408
+Epoch  19/30 | Train: 0.00377 | Test: 0.00399
+Epoch  20/30 | Train: 0.00369 | Test: 0.00388
+Epoch  21/30 | Train: 0.00360 | Test: 0.00373
+Epoch  22/30 | Train: 0.00353 | Test: 0.00377
+Epoch  23/30 | Train: 0.00345 | Test: 0.00365
+Epoch  24/30 | Train: 0.00339 | Test: 0.00355
+Epoch  25/30 | Train: 0.00331 | Test: 0.00366
+Epoch  26/30 | Train: 0.00326 | Test: 0.00347
+Epoch  27/30 | Train: 0.00320 | Test: 0.00344
+Epoch  28/30 | Train: 0.00315 | Test: 0.00363
+Epoch  29/30 | Train: 0.00310 | Test: 0.00325
+Epoch  30/30 | Train: 0.00305 | Test: 0.00330
+Saved: plots\architecture_1\ANN_bn64_loss.png
+Saved: plots\architecture_1\ANN_bn64_recon.png
+Saved: plots\architecture_1\ANN_bn64_error_heatmap.png
+Saved: plots\architecture_1\ANN_bn64_latent_ops.png
 
 ========================================
-Training CNN_bn32
+architecture_1  |  Training CNN_bn64
 ========================================
-Epoch   1/30 | Train: 0.03490 | Test: 0.01408
-Epoch   2/30 | Train: 0.01208 | Test: 0.01074
-Epoch   3/30 | Train: 0.00997 | Test: 0.00946
-Epoch   4/30 | Train: 0.00898 | Test: 0.00875
-Epoch   5/30 | Train: 0.00837 | Test: 0.00823
-Epoch   6/30 | Train: 0.00793 | Test: 0.00789
-Epoch   7/30 | Train: 0.00762 | Test: 0.00761
-Epoch   8/30 | Train: 0.00737 | Test: 0.00740
-Epoch   9/30 | Train: 0.00717 | Test: 0.00720
-Epoch  10/30 | Train: 0.00701 | Test: 0.00710
-Epoch  11/30 | Train: 0.00688 | Test: 0.00694
-Epoch  12/30 | Train: 0.00677 | Test: 0.00689
-Epoch  13/30 | Train: 0.00668 | Test: 0.00677
-Epoch  14/30 | Train: 0.00660 | Test: 0.00672
-Epoch  15/30 | Train: 0.00653 | Test: 0.00666
-Epoch  16/30 | Train: 0.00647 | Test: 0.00654
-Epoch  17/30 | Train: 0.00641 | Test: 0.00652
-Epoch  18/30 | Train: 0.00635 | Test: 0.00644
-Epoch  19/30 | Train: 0.00631 | Test: 0.00647
-Epoch  20/30 | Train: 0.00627 | Test: 0.00646
-Epoch  21/30 | Train: 0.00622 | Test: 0.00633
-Epoch  22/30 | Train: 0.00619 | Test: 0.00634
-Epoch  23/30 | Train: 0.00616 | Test: 0.00631
-Epoch  24/30 | Train: 0.00612 | Test: 0.00628
-Epoch  25/30 | Train: 0.00609 | Test: 0.00625
-Epoch  26/30 | Train: 0.00607 | Test: 0.00621
-Epoch  27/30 | Train: 0.00604 | Test: 0.00620
-Epoch  28/30 | Train: 0.00601 | Test: 0.00617
-Epoch  29/30 | Train: 0.00599 | Test: 0.00612
-Epoch  30/30 | Train: 0.00597 | Test: 0.00610
-Saved: plots/CNN_bn32_loss.png
-Saved: plots/CNN_bn32_recon.png
-C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:121: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
-  plt.tight_layout()
-Saved: plots/CNN_bn32_error_heatmap.png
-Saved: plots/CNN_bn32_latent_pca.png
+Epoch   1/30 | Train: 0.02908 | Test: 0.00921
+Epoch   2/30 | Train: 0.00738 | Test: 0.00633
+Epoch   3/30 | Train: 0.00556 | Test: 0.00516
+Epoch   4/30 | Train: 0.00473 | Test: 0.00451
+Epoch   5/30 | Train: 0.00425 | Test: 0.00414
+Epoch   6/30 | Train: 0.00394 | Test: 0.00388
+Epoch   7/30 | Train: 0.00372 | Test: 0.00370
+Epoch   8/30 | Train: 0.00356 | Test: 0.00358
+Epoch   9/30 | Train: 0.00344 | Test: 0.00349
+Epoch  10/30 | Train: 0.00334 | Test: 0.00340
+Epoch  11/30 | Train: 0.00326 | Test: 0.00332
+Epoch  12/30 | Train: 0.00320 | Test: 0.00324
+Epoch  13/30 | Train: 0.00313 | Test: 0.00325
+Epoch  14/30 | Train: 0.00308 | Test: 0.00312
+Epoch  15/30 | Train: 0.00304 | Test: 0.00313
+Epoch  16/30 | Train: 0.00300 | Test: 0.00305
+Epoch  17/30 | Train: 0.00297 | Test: 0.00304
+Epoch  18/30 | Train: 0.00294 | Test: 0.00303
+Epoch  19/30 | Train: 0.00292 | Test: 0.00297
+Epoch  20/30 | Train: 0.00289 | Test: 0.00296
+Epoch  21/30 | Train: 0.00287 | Test: 0.00294
+Epoch  22/30 | Train: 0.00285 | Test: 0.00290
+Epoch  23/30 | Train: 0.00283 | Test: 0.00294
+Epoch  24/30 | Train: 0.00281 | Test: 0.00291
+Epoch  25/30 | Train: 0.00280 | Test: 0.00287
+Epoch  26/30 | Train: 0.00279 | Test: 0.00285
+Epoch  27/30 | Train: 0.00277 | Test: 0.00282
+Epoch  28/30 | Train: 0.00276 | Test: 0.00285
+Epoch  29/30 | Train: 0.00274 | Test: 0.00282
+Epoch  30/30 | Train: 0.00273 | Test: 0.00281
+Saved: plots\architecture_1\CNN_bn64_loss.png
+Saved: plots\architecture_1\CNN_bn64_recon.png
+Saved: plots\architecture_1\CNN_bn64_error_heatmap.png
+Saved: plots\architecture_1\CNN_bn64_latent_ops.png
 
 ========================================
-Training ANN_bn64
+architecture_1  |  Training ANN_bn128
 ========================================
-Epoch   1/30 | Train: 0.03791 | Test: 0.01756
-Epoch   2/30 | Train: 0.01377 | Test: 0.01145
-Epoch   3/30 | Train: 0.01002 | Test: 0.00931
-Epoch   4/30 | Train: 0.00838 | Test: 0.00804
-Epoch   5/30 | Train: 0.00744 | Test: 0.00751
-Epoch   6/30 | Train: 0.00676 | Test: 0.00687
-Epoch   7/30 | Train: 0.00625 | Test: 0.00634
-Epoch   8/30 | Train: 0.00585 | Test: 0.00597
-Epoch   9/30 | Train: 0.00555 | Test: 0.00581
-Epoch  10/30 | Train: 0.00525 | Test: 0.00551
-Epoch  11/30 | Train: 0.00499 | Test: 0.00517
-Epoch  12/30 | Train: 0.00476 | Test: 0.00486
-Epoch  13/30 | Train: 0.00457 | Test: 0.00467
-Epoch  14/30 | Train: 0.00439 | Test: 0.00470
-Epoch  15/30 | Train: 0.00424 | Test: 0.00446
-Epoch  16/30 | Train: 0.00411 | Test: 0.00443
-Epoch  17/30 | Train: 0.00396 | Test: 0.00426
-Epoch  18/30 | Train: 0.00386 | Test: 0.00406
-Epoch  19/30 | Train: 0.00375 | Test: 0.00396
-Epoch  20/30 | Train: 0.00363 | Test: 0.00390
-Epoch  21/30 | Train: 0.00354 | Test: 0.00367
-Epoch  22/30 | Train: 0.00345 | Test: 0.00377
-Epoch  23/30 | Train: 0.00338 | Test: 0.00361
-Epoch  24/30 | Train: 0.00331 | Test: 0.00348
-Epoch  25/30 | Train: 0.00326 | Test: 0.00350
-Epoch  26/30 | Train: 0.00319 | Test: 0.00340
-Epoch  27/30 | Train: 0.00315 | Test: 0.00337
-Epoch  28/30 | Train: 0.00309 | Test: 0.00322
-Epoch  29/30 | Train: 0.00304 | Test: 0.00340
-Epoch  30/30 | Train: 0.00300 | Test: 0.00325
-Saved: plots/ANN_bn64_loss.png
-Saved: plots/ANN_bn64_recon.png
-C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:121: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
-  plt.tight_layout()
-Saved: plots/ANN_bn64_error_heatmap.png
-Saved: plots/ANN_bn64_latent_pca.png
+Epoch   1/30 | Train: 0.03789 | Test: 0.01730
+Epoch   2/30 | Train: 0.01349 | Test: 0.01136
+Epoch   3/30 | Train: 0.00980 | Test: 0.00897
+Epoch   4/30 | Train: 0.00807 | Test: 0.00786
+Epoch   5/30 | Train: 0.00703 | Test: 0.00709
+Epoch   6/30 | Train: 0.00633 | Test: 0.00638
+Epoch   7/30 | Train: 0.00580 | Test: 0.00599
+Epoch   8/30 | Train: 0.00538 | Test: 0.00541
+Epoch   9/30 | Train: 0.00503 | Test: 0.00528
+Epoch  10/30 | Train: 0.00476 | Test: 0.00489
+Epoch  11/30 | Train: 0.00453 | Test: 0.00480
+Epoch  12/30 | Train: 0.00432 | Test: 0.00466
+Epoch  13/30 | Train: 0.00414 | Test: 0.00432
+Epoch  14/30 | Train: 0.00399 | Test: 0.00409
+Epoch  15/30 | Train: 0.00383 | Test: 0.00402
+Epoch  16/30 | Train: 0.00369 | Test: 0.00383
+Epoch  17/30 | Train: 0.00356 | Test: 0.00376
+Epoch  18/30 | Train: 0.00345 | Test: 0.00375
+Epoch  19/30 | Train: 0.00333 | Test: 0.00352
+Epoch  20/30 | Train: 0.00325 | Test: 0.00343
+Epoch  21/30 | Train: 0.00315 | Test: 0.00348
+Epoch  22/30 | Train: 0.00308 | Test: 0.00329
+Epoch  23/30 | Train: 0.00300 | Test: 0.00329
+Epoch  24/30 | Train: 0.00293 | Test: 0.00322
+Epoch  25/30 | Train: 0.00288 | Test: 0.00308
+Epoch  26/30 | Train: 0.00281 | Test: 0.00302
+Epoch  27/30 | Train: 0.00275 | Test: 0.00289
+Epoch  28/30 | Train: 0.00270 | Test: 0.00300
+Epoch  29/30 | Train: 0.00266 | Test: 0.00285
+Epoch  30/30 | Train: 0.00261 | Test: 0.00293
+Saved: plots\architecture_1\ANN_bn128_loss.png
+Saved: plots\architecture_1\ANN_bn128_recon.png
+Saved: plots\architecture_1\ANN_bn128_error_heatmap.png
+Saved: plots\architecture_1\ANN_bn128_latent_ops.png
 
 ========================================
-Training CNN_bn64
+architecture_1  |  Training CNN_bn128
 ========================================
-Epoch   1/30 | Train: 0.03502 | Test: 0.01137
-Epoch   2/30 | Train: 0.00889 | Test: 0.00730
-Epoch   3/30 | Train: 0.00646 | Test: 0.00583
-Epoch   4/30 | Train: 0.00536 | Test: 0.00508
-Epoch   5/30 | Train: 0.00471 | Test: 0.00466
-Epoch   6/30 | Train: 0.00429 | Test: 0.00417
-Epoch   7/30 | Train: 0.00399 | Test: 0.00397
-Epoch   8/30 | Train: 0.00378 | Test: 0.00385
-Epoch   9/30 | Train: 0.00361 | Test: 0.00361
-Epoch  10/30 | Train: 0.00349 | Test: 0.00352
-Epoch  11/30 | Train: 0.00338 | Test: 0.00347
-Epoch  12/30 | Train: 0.00330 | Test: 0.00330
-Epoch  13/30 | Train: 0.00323 | Test: 0.00327
-Epoch  14/30 | Train: 0.00317 | Test: 0.00325
-Epoch  15/30 | Train: 0.00312 | Test: 0.00315
-Epoch  16/30 | Train: 0.00307 | Test: 0.00313
-Epoch  17/30 | Train: 0.00304 | Test: 0.00306
-Epoch  18/30 | Train: 0.00300 | Test: 0.00307
-Epoch  19/30 | Train: 0.00297 | Test: 0.00303
-Epoch  20/30 | Train: 0.00294 | Test: 0.00299
-Epoch  21/30 | Train: 0.00291 | Test: 0.00298
-Epoch  22/30 | Train: 0.00289 | Test: 0.00297
-Epoch  23/30 | Train: 0.00286 | Test: 0.00296
-Epoch  24/30 | Train: 0.00285 | Test: 0.00296
-Epoch  25/30 | Train: 0.00282 | Test: 0.00290
-Epoch  26/30 | Train: 0.00281 | Test: 0.00287
-Epoch  27/30 | Train: 0.00279 | Test: 0.00286
-Epoch  28/30 | Train: 0.00278 | Test: 0.00285
-Epoch  29/30 | Train: 0.00276 | Test: 0.00285
-Epoch  30/30 | Train: 0.00275 | Test: 0.00280
-Saved: plots/CNN_bn64_loss.png
-Saved: plots/CNN_bn64_recon.png
-C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:121: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
-  plt.tight_layout()
-Saved: plots/CNN_bn64_error_heatmap.png
-Saved: plots/CNN_bn64_latent_pca.png
+Epoch   1/30 | Train: 0.02701 | Test: 0.00785
+Epoch   2/30 | Train: 0.00607 | Test: 0.00510
+Epoch   3/30 | Train: 0.00447 | Test: 0.00416
+Epoch   4/30 | Train: 0.00379 | Test: 0.00364
+Epoch   5/30 | Train: 0.00339 | Test: 0.00330
+Epoch   6/30 | Train: 0.00312 | Test: 0.00311
+Epoch   7/30 | Train: 0.00291 | Test: 0.00293
+Epoch   8/30 | Train: 0.00276 | Test: 0.00279
+Epoch   9/30 | Train: 0.00263 | Test: 0.00262
+Epoch  10/30 | Train: 0.00251 | Test: 0.00253
+Epoch  11/30 | Train: 0.00243 | Test: 0.00242
+Epoch  12/30 | Train: 0.00234 | Test: 0.00238
+Epoch  13/30 | Train: 0.00227 | Test: 0.00229
+Epoch  14/30 | Train: 0.00221 | Test: 0.00223
+Epoch  15/30 | Train: 0.00215 | Test: 0.00221
+Epoch  16/30 | Train: 0.00210 | Test: 0.00215
+Epoch  17/30 | Train: 0.00206 | Test: 0.00212
+Epoch  18/30 | Train: 0.00202 | Test: 0.00212
+Epoch  19/30 | Train: 0.00199 | Test: 0.00203
+Epoch  20/30 | Train: 0.00196 | Test: 0.00199
+Epoch  21/30 | Train: 0.00194 | Test: 0.00200
+Epoch  22/30 | Train: 0.00191 | Test: 0.00196
+Epoch  23/30 | Train: 0.00189 | Test: 0.00197
+Epoch  24/30 | Train: 0.00187 | Test: 0.00192
+Epoch  25/30 | Train: 0.00185 | Test: 0.00193
+Epoch  26/30 | Train: 0.00183 | Test: 0.00189
+Epoch  27/30 | Train: 0.00181 | Test: 0.00187
+Epoch  28/30 | Train: 0.00180 | Test: 0.00190
+Epoch  29/30 | Train: 0.00179 | Test: 0.00185
+Epoch  30/30 | Train: 0.00177 | Test: 0.00187
+Saved: plots\architecture_1\CNN_bn128_loss.png
+Saved: plots\architecture_1\CNN_bn128_recon.png
+Saved: plots\architecture_1\CNN_bn128_error_heatmap.png
+Saved: plots\architecture_1\CNN_bn128_latent_ops.png
 
 ========================================
-Training ANN_bn128
+architecture_1  |  Training ANN_bn256
 ========================================
-Epoch   1/30 | Train: 0.03758 | Test: 0.01743
-Epoch   2/30 | Train: 0.01339 | Test: 0.01124
-Epoch   3/30 | Train: 0.00968 | Test: 0.00889
-Epoch   4/30 | Train: 0.00803 | Test: 0.00762
-Epoch   5/30 | Train: 0.00705 | Test: 0.00715
-Epoch   6/30 | Train: 0.00632 | Test: 0.00633
-Epoch   7/30 | Train: 0.00580 | Test: 0.00592
-Epoch   8/30 | Train: 0.00541 | Test: 0.00557
-Epoch   9/30 | Train: 0.00508 | Test: 0.00517
-Epoch  10/30 | Train: 0.00481 | Test: 0.00487
-Epoch  11/30 | Train: 0.00459 | Test: 0.00486
-Epoch  12/30 | Train: 0.00441 | Test: 0.00455
-Epoch  13/30 | Train: 0.00421 | Test: 0.00441
-Epoch  14/30 | Train: 0.00403 | Test: 0.00418
-Epoch  15/30 | Train: 0.00387 | Test: 0.00421
-Epoch  16/30 | Train: 0.00372 | Test: 0.00391
-Epoch  17/30 | Train: 0.00359 | Test: 0.00387
-Epoch  18/30 | Train: 0.00348 | Test: 0.00376
-Epoch  19/30 | Train: 0.00338 | Test: 0.00355
-Epoch  20/30 | Train: 0.00328 | Test: 0.00352
-Epoch  21/30 | Train: 0.00320 | Test: 0.00340
-Epoch  22/30 | Train: 0.00311 | Test: 0.00329
-Epoch  23/30 | Train: 0.00304 | Test: 0.00320
-Epoch  24/30 | Train: 0.00296 | Test: 0.00312
-Epoch  25/30 | Train: 0.00290 | Test: 0.00309
-Epoch  26/30 | Train: 0.00283 | Test: 0.00306
-Epoch  27/30 | Train: 0.00277 | Test: 0.00312
-Epoch  28/30 | Train: 0.00274 | Test: 0.00302
-Epoch  29/30 | Train: 0.00268 | Test: 0.00295
-Epoch  30/30 | Train: 0.00263 | Test: 0.00281
-Saved: plots/ANN_bn128_loss.png
-Saved: plots/ANN_bn128_recon.png
-C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:121: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
-  plt.tight_layout()
-Saved: plots/ANN_bn128_error_heatmap.png
-Saved: plots/ANN_bn128_latent_pca.png
+Epoch   1/30 | Train: 0.03927 | Test: 0.01746
+Epoch   2/30 | Train: 0.01334 | Test: 0.01099
+Epoch   3/30 | Train: 0.00970 | Test: 0.00916
+Epoch   4/30 | Train: 0.00793 | Test: 0.00771
+Epoch   5/30 | Train: 0.00691 | Test: 0.00679
+Epoch   6/30 | Train: 0.00618 | Test: 0.00605
+Epoch   7/30 | Train: 0.00565 | Test: 0.00577
+Epoch   8/30 | Train: 0.00523 | Test: 0.00544
+Epoch   9/30 | Train: 0.00487 | Test: 0.00490
+Epoch  10/30 | Train: 0.00457 | Test: 0.00467
+Epoch  11/30 | Train: 0.00434 | Test: 0.00458
+Epoch  12/30 | Train: 0.00414 | Test: 0.00438
+Epoch  13/30 | Train: 0.00394 | Test: 0.00423
+Epoch  14/30 | Train: 0.00379 | Test: 0.00405
+Epoch  15/30 | Train: 0.00365 | Test: 0.00403
+Epoch  16/30 | Train: 0.00352 | Test: 0.00382
+Epoch  17/30 | Train: 0.00341 | Test: 0.00377
+Epoch  18/30 | Train: 0.00332 | Test: 0.00357
+Epoch  19/30 | Train: 0.00321 | Test: 0.00351
+Epoch  20/30 | Train: 0.00311 | Test: 0.00323
+Epoch  21/30 | Train: 0.00303 | Test: 0.00321
+Epoch  22/30 | Train: 0.00295 | Test: 0.00324
+Epoch  23/30 | Train: 0.00289 | Test: 0.00312
+Epoch  24/30 | Train: 0.00282 | Test: 0.00294
+Epoch  25/30 | Train: 0.00275 | Test: 0.00296
+Epoch  26/30 | Train: 0.00271 | Test: 0.00299
+Epoch  27/30 | Train: 0.00264 | Test: 0.00287
+Epoch  28/30 | Train: 0.00259 | Test: 0.00293
+Epoch  29/30 | Train: 0.00255 | Test: 0.00283
+Epoch  30/30 | Train: 0.00251 | Test: 0.00267
+Saved: plots\architecture_1\ANN_bn256_loss.png
+Saved: plots\architecture_1\ANN_bn256_recon.png
+Saved: plots\architecture_1\ANN_bn256_error_heatmap.png
+Saved: plots\architecture_1\ANN_bn256_latent_ops.png
 
 ========================================
-Training CNN_bn128
+architecture_1  |  Training CNN_bn256
 ========================================
-Epoch   1/30 | Train: 0.02452 | Test: 0.00758
-Epoch   2/30 | Train: 0.00581 | Test: 0.00490
-Epoch   3/30 | Train: 0.00434 | Test: 0.00402
-Epoch   4/30 | Train: 0.00365 | Test: 0.00346
-Epoch   5/30 | Train: 0.00323 | Test: 0.00318
-Epoch   6/30 | Train: 0.00293 | Test: 0.00292
-Epoch   7/30 | Train: 0.00272 | Test: 0.00267
-Epoch   8/30 | Train: 0.00254 | Test: 0.00250
-Epoch   9/30 | Train: 0.00242 | Test: 0.00247
-Epoch  10/30 | Train: 0.00231 | Test: 0.00234
-Epoch  11/30 | Train: 0.00222 | Test: 0.00223
-Epoch  12/30 | Train: 0.00214 | Test: 0.00219
-Epoch  13/30 | Train: 0.00208 | Test: 0.00213
-Epoch  14/30 | Train: 0.00202 | Test: 0.00205
-Epoch  15/30 | Train: 0.00197 | Test: 0.00204
-Epoch  16/30 | Train: 0.00193 | Test: 0.00198
-Epoch  17/30 | Train: 0.00189 | Test: 0.00195
-Epoch  18/30 | Train: 0.00186 | Test: 0.00190
-Epoch  19/30 | Train: 0.00183 | Test: 0.00190
-Epoch  20/30 | Train: 0.00180 | Test: 0.00186
-Epoch  21/30 | Train: 0.00178 | Test: 0.00183
-Epoch  22/30 | Train: 0.00176 | Test: 0.00185
-Epoch  23/30 | Train: 0.00174 | Test: 0.00182
-Epoch  24/30 | Train: 0.00171 | Test: 0.00179
-Epoch  25/30 | Train: 0.00170 | Test: 0.00175
-Epoch  26/30 | Train: 0.00169 | Test: 0.00175
-Epoch  27/30 | Train: 0.00167 | Test: 0.00172
-Epoch  28/30 | Train: 0.00165 | Test: 0.00172
-Epoch  29/30 | Train: 0.00164 | Test: 0.00170
-Epoch  30/30 | Train: 0.00163 | Test: 0.00169
-Saved: plots/CNN_bn128_loss.png
-Saved: plots/CNN_bn128_recon.png
-C:\Git programs\AIMS\Image compression and reconstruction task\AIMS-Image-compression-and-reconstruction-task\evaluate.py:121: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
-  plt.tight_layout()
-Saved: plots/CNN_bn128_error_heatmap.png
-Saved: plots/CNN_bn128_latent_pca.png
-Saved: plots/ANN_bottleneck_comparison.png
-Saved: plots/CNN_bottleneck_comparison.png
-Saved: plots/ANN_vs_CNN_final_loss.png
-Saved: plots/all_test_curves.png
+Epoch   1/30 | Train: 0.02369 | Test: 0.00760
+Epoch   2/30 | Train: 0.00601 | Test: 0.00508
+Epoch   3/30 | Train: 0.00446 | Test: 0.00416
+Epoch   4/30 | Train: 0.00373 | Test: 0.00358
+Epoch   5/30 | Train: 0.00332 | Test: 0.00324
+Epoch   6/30 | Train: 0.00302 | Test: 0.00301
+Epoch   7/30 | Train: 0.00280 | Test: 0.00279
+Epoch   8/30 | Train: 0.00263 | Test: 0.00265
+Epoch   9/30 | Train: 0.00250 | Test: 0.00251
+Epoch  10/30 | Train: 0.00239 | Test: 0.00245
+Epoch  11/30 | Train: 0.00229 | Test: 0.00231
+Epoch  12/30 | Train: 0.00220 | Test: 0.00222
+Epoch  13/30 | Train: 0.00213 | Test: 0.00221
+Epoch  14/30 | Train: 0.00206 | Test: 0.00210
+Epoch  15/30 | Train: 0.00200 | Test: 0.00207
+Epoch  16/30 | Train: 0.00196 | Test: 0.00203
+Epoch  17/30 | Train: 0.00191 | Test: 0.00198
+Epoch  18/30 | Train: 0.00187 | Test: 0.00192
+Epoch  19/30 | Train: 0.00183 | Test: 0.00191
+Epoch  20/30 | Train: 0.00179 | Test: 0.00186
+Epoch  21/30 | Train: 0.00176 | Test: 0.00181
+Epoch  22/30 | Train: 0.00173 | Test: 0.00180
+Epoch  23/30 | Train: 0.00171 | Test: 0.00182
+Epoch  24/30 | Train: 0.00168 | Test: 0.00178
+Epoch  25/30 | Train: 0.00166 | Test: 0.00176
+Epoch  26/30 | Train: 0.00164 | Test: 0.00169
+Epoch  27/30 | Train: 0.00162 | Test: 0.00176
+Epoch  28/30 | Train: 0.00160 | Test: 0.00167
+Epoch  29/30 | Train: 0.00158 | Test: 0.00167
+Epoch  30/30 | Train: 0.00157 | Test: 0.00164
+Saved: plots\architecture_1\CNN_bn256_loss.png
+Saved: plots\architecture_1\CNN_bn256_recon.png
+Saved: plots\architecture_1\CNN_bn256_error_heatmap.png
+Saved: plots\architecture_1\CNN_bn256_latent_ops.png
+Saved: plots\architecture_1\ANN_bottleneck_comparison.png
+Saved: plots\architecture_1\CNN_bottleneck_comparison.png
+Saved: plots\architecture_1\ANN_vs_CNN_final_loss.png
+Saved: plots\architecture_1\all_test_curves.png
 
-All plots saved to plots/
+All plots for architecture_1 saved to plots\architecture_1/
+
+========================================
+architecture_2  |  Training ANN_bn32
+========================================
+Epoch   1/30 | Train: 0.03820 | Test: 0.02352
+Epoch   2/30 | Train: 0.02800 | Test: 0.02071
+Epoch   3/30 | Train: 0.02568 | Test: 0.01844
+Epoch   4/30 | Train: 0.02430 | Test: 0.01747
+Epoch   5/30 | Train: 0.02336 | Test: 0.01659
+Epoch   6/30 | Train: 0.02264 | Test: 0.01664
+Epoch   7/30 | Train: 0.02210 | Test: 0.01550
+Epoch   8/30 | Train: 0.02171 | Test: 0.01547
+Epoch   9/30 | Train: 0.02136 | Test: 0.01521
+Epoch  10/30 | Train: 0.02111 | Test: 0.01447
+Epoch  11/30 | Train: 0.02082 | Test: 0.01392
+Epoch  12/30 | Train: 0.02053 | Test: 0.01414
+Epoch  13/30 | Train: 0.02029 | Test: 0.01386
+Epoch  14/30 | Train: 0.02008 | Test: 0.01350
+Epoch  15/30 | Train: 0.01991 | Test: 0.01333
+Epoch  16/30 | Train: 0.01978 | Test: 0.01322
+Epoch  17/30 | Train: 0.01962 | Test: 0.01315
+Epoch  18/30 | Train: 0.01948 | Test: 0.01314
+Epoch  19/30 | Train: 0.01939 | Test: 0.01330
+Epoch  20/30 | Train: 0.01925 | Test: 0.01289
+Epoch  21/30 | Train: 0.01913 | Test: 0.01306
+Epoch  22/30 | Train: 0.01901 | Test: 0.01243
+Epoch  23/30 | Train: 0.01880 | Test: 0.01270
+Epoch  24/30 | Train: 0.01866 | Test: 0.01221
+Epoch  25/30 | Train: 0.01849 | Test: 0.01231
+Epoch  26/30 | Train: 0.01834 | Test: 0.01184
+Epoch  27/30 | Train: 0.01824 | Test: 0.01180
+Epoch  28/30 | Train: 0.01809 | Test: 0.01182
+Epoch  29/30 | Train: 0.01799 | Test: 0.01210
+Epoch  30/30 | Train: 0.01786 | Test: 0.01174
+Saved: plots\architecture_2\ANN_bn32_loss.png
+Saved: plots\architecture_2\ANN_bn32_recon.png
+Saved: plots\architecture_2\ANN_bn32_error_heatmap.png
+Saved: plots\architecture_2\ANN_bn32_latent_ops.png
+
+========================================
+architecture_2  |  Training CNN_bn32
+========================================
+Epoch   1/30 | Train: 0.01333 | Test: 0.00569
+Epoch   2/30 | Train: 0.00493 | Test: 0.00459
+Epoch   3/30 | Train: 0.00422 | Test: 0.00430
+Epoch   3/30 | Train: 0.00422 | Test: 0.00430
+Epoch   4/30 | Train: 0.00388 | Test: 0.00384
+Epoch   5/30 | Train: 0.00362 | Test: 0.00363
+Epoch   6/30 | Train: 0.00347 | Test: 0.00479
+Epoch   7/30 | Train: 0.00333 | Test: 0.00323
+Epoch   8/30 | Train: 0.00321 | Test: 0.00343
+Epoch   9/30 | Train: 0.00310 | Test: 0.00386
+Epoch  10/30 | Train: 0.00302 | Test: 0.00322
+Epoch  11/30 | Train: 0.00292 | Test: 0.00342
+Epoch  12/30 | Train: 0.00286 | Test: 0.00299
+Epoch  13/30 | Train: 0.00279 | Test: 0.00290
+Epoch  14/30 | Train: 0.00274 | Test: 0.00289
+Epoch  15/30 | Train: 0.00269 | Test: 0.00286
+Epoch  16/30 | Train: 0.00265 | Test: 0.00281
+Epoch  17/30 | Train: 0.00260 | Test: 0.00290
+Epoch  18/30 | Train: 0.00257 | Test: 0.00330
+Epoch  19/30 | Train: 0.00253 | Test: 0.00282
+Epoch  20/30 | Train: 0.00251 | Test: 0.00283
+Epoch  21/30 | Train: 0.00247 | Test: 0.00294
+Epoch  22/30 | Train: 0.00244 | Test: 0.00290
+Epoch  23/30 | Train: 0.00240 | Test: 0.00270
+Epoch  24/30 | Train: 0.00238 | Test: 0.00276
+Epoch  25/30 | Train: 0.00236 | Test: 0.00263
+Epoch  26/30 | Train: 0.00233 | Test: 0.00270
+Epoch  27/30 | Train: 0.00232 | Test: 0.00261
+Epoch  28/30 | Train: 0.00231 | Test: 0.00269
+Epoch  29/30 | Train: 0.00229 | Test: 0.00266
+Epoch  30/30 | Train: 0.00226 | Test: 0.00260
+Saved: plots\architecture_2\CNN_bn32_loss.png
+Saved: plots\architecture_2\CNN_bn32_recon.png
+Saved: plots\architecture_2\CNN_bn32_error_heatmap.png
+Saved: plots\architecture_2\CNN_bn32_latent_ops.png
+
+========================================
+architecture_2  |  Training ANN_bn64
+========================================
+Epoch   1/30 | Train: 0.03812 | Test: 0.02347
+Epoch   2/30 | Train: 0.02716 | Test: 0.01965
+Epoch   3/30 | Train: 0.02485 | Test: 0.01782
+Epoch   4/30 | Train: 0.02360 | Test: 0.01669
+Epoch   5/30 | Train: 0.02285 | Test: 0.01658
+Epoch   6/30 | Train: 0.02232 | Test: 0.01643
+Epoch   7/30 | Train: 0.02183 | Test: 0.01521
+Epoch   8/30 | Train: 0.02138 | Test: 0.01439
+Epoch   9/30 | Train: 0.02096 | Test: 0.01431
+Epoch  10/30 | Train: 0.02064 | Test: 0.01417
+Epoch  11/30 | Train: 0.02036 | Test: 0.01371
+Epoch  12/30 | Train: 0.02013 | Test: 0.01376
+Epoch  13/30 | Train: 0.01993 | Test: 0.01331
+Epoch  14/30 | Train: 0.01971 | Test: 0.01296
+Epoch  15/30 | Train: 0.01953 | Test: 0.01290
+Epoch  16/30 | Train: 0.01934 | Test: 0.01256
+Epoch  17/30 | Train: 0.01920 | Test: 0.01239
+Epoch  18/30 | Train: 0.01902 | Test: 0.01275
+Epoch  19/30 | Train: 0.01891 | Test: 0.01274
+Epoch  20/30 | Train: 0.01878 | Test: 0.01255
+Epoch  21/30 | Train: 0.01866 | Test: 0.01199
+Epoch  22/30 | Train: 0.01858 | Test: 0.01221
+Epoch  23/30 | Train: 0.01848 | Test: 0.01204
+Epoch  24/30 | Train: 0.01837 | Test: 0.01194
+Epoch  25/30 | Train: 0.01828 | Test: 0.01182
+Epoch  26/30 | Train: 0.01822 | Test: 0.01169
+Epoch  27/30 | Train: 0.01815 | Test: 0.01155
+Epoch  28/30 | Train: 0.01804 | Test: 0.01180
+Epoch  29/30 | Train: 0.01796 | Test: 0.01159
+Epoch  30/30 | Train: 0.01789 | Test: 0.01146
+Saved: plots\architecture_2\ANN_bn64_loss.png
+Saved: plots\architecture_2\ANN_bn64_recon.png
+Saved: plots\architecture_2\ANN_bn64_error_heatmap.png
+Saved: plots\architecture_2\ANN_bn64_latent_ops.png
+
+========================================
+architecture_2  |  Training CNN_bn64
+========================================
+Epoch   1/30 | Train: 0.01020 | Test: 0.00301
+Epoch   2/30 | Train: 0.00247 | Test: 0.00220
+Epoch   3/30 | Train: 0.00198 | Test: 0.00187
+Epoch   4/30 | Train: 0.00173 | Test: 0.00183
+Epoch   5/30 | Train: 0.00161 | Test: 0.00159
+Epoch   6/30 | Train: 0.00152 | Test: 0.00155
+Epoch   7/30 | Train: 0.00144 | Test: 0.00138
+Epoch   8/30 | Train: 0.00137 | Test: 0.00152
+Epoch   9/30 | Train: 0.00134 | Test: 0.00154
+Epoch  10/30 | Train: 0.00127 | Test: 0.00136
+Epoch  11/30 | Train: 0.00123 | Test: 0.00166
+Epoch  12/30 | Train: 0.00119 | Test: 0.00120
+Epoch  13/30 | Train: 0.00116 | Test: 0.00120
+Epoch  14/30 | Train: 0.00113 | Test: 0.00117
+Epoch  15/30 | Train: 0.00111 | Test: 0.00126
+Epoch  16/30 | Train: 0.00108 | Test: 0.00123
+Epoch  17/30 | Train: 0.00107 | Test: 0.00136
+Epoch  18/30 | Train: 0.00105 | Test: 0.00109
+Epoch  19/30 | Train: 0.00104 | Test: 0.00109
+Epoch  20/30 | Train: 0.00101 | Test: 0.00128
+Epoch  21/30 | Train: 0.00100 | Test: 0.00111
+Epoch  22/30 | Train: 0.00098 | Test: 0.00109
+Epoch  23/30 | Train: 0.00097 | Test: 0.00106
+Epoch  24/30 | Train: 0.00097 | Test: 0.00107
+Epoch  25/30 | Train: 0.00095 | Test: 0.00109
+Epoch  26/30 | Train: 0.00093 | Test: 0.00101
+Epoch  27/30 | Train: 0.00093 | Test: 0.00100
+Epoch  28/30 | Train: 0.00092 | Test: 0.00108
+Epoch  29/30 | Train: 0.00091 | Test: 0.00104
+Epoch  30/30 | Train: 0.00090 | Test: 0.00101
+Saved: plots\architecture_2\CNN_bn64_loss.png
+Saved: plots\architecture_2\CNN_bn64_recon.png
+Saved: plots\architecture_2\CNN_bn64_error_heatmap.png
+Saved: plots\architecture_2\CNN_bn64_latent_ops.png
+
+========================================
+architecture_2  |  Training ANN_bn128
+========================================
+Epoch   1/30 | Train: 0.03741 | Test: 0.02315
+Epoch   2/30 | Train: 0.02710 | Test: 0.01903
+Epoch   3/30 | Train: 0.02460 | Test: 0.01745
+Epoch   4/30 | Train: 0.02343 | Test: 0.01672
+Epoch   5/30 | Train: 0.02261 | Test: 0.01559
+Epoch   6/30 | Train: 0.02200 | Test: 0.01523
+Epoch   7/30 | Train: 0.02151 | Test: 0.01468
+Epoch   8/30 | Train: 0.02104 | Test: 0.01407
+Epoch   9/30 | Train: 0.02060 | Test: 0.01415
+Epoch  10/30 | Train: 0.02026 | Test: 0.01428
+Epoch  11/30 | Train: 0.02004 | Test: 0.01368
+Epoch  12/30 | Train: 0.01978 | Test: 0.01335
+Epoch  13/30 | Train: 0.01960 | Test: 0.01311
+Epoch  14/30 | Train: 0.01941 | Test: 0.01274
+Epoch  15/30 | Train: 0.01926 | Test: 0.01288
+Epoch  16/30 | Train: 0.01910 | Test: 0.01279
+Epoch  17/30 | Train: 0.01897 | Test: 0.01258
+Epoch  18/30 | Train: 0.01881 | Test: 0.01241
+Epoch  19/30 | Train: 0.01869 | Test: 0.01226
+Epoch  20/30 | Train: 0.01855 | Test: 0.01224
+Epoch  21/30 | Train: 0.01841 | Test: 0.01196
+Epoch  22/30 | Train: 0.01830 | Test: 0.01207
+Epoch  23/30 | Train: 0.01821 | Test: 0.01184
+Epoch  24/30 | Train: 0.01806 | Test: 0.01169
+Epoch  25/30 | Train: 0.01794 | Test: 0.01145
+Epoch  26/30 | Train: 0.01781 | Test: 0.01153
+Epoch  27/30 | Train: 0.01771 | Test: 0.01124
+Epoch  28/30 | Train: 0.01763 | Test: 0.01152
+Epoch  29/30 | Train: 0.01752 | Test: 0.01150
+Epoch  30/30 | Train: 0.01745 | Test: 0.01106
+Saved: plots\architecture_2\ANN_bn128_loss.png
+Saved: plots\architecture_2\ANN_bn128_recon.png
+Saved: plots\architecture_2\ANN_bn128_error_heatmap.png
+Saved: plots\architecture_2\ANN_bn128_latent_ops.png
+
+========================================
+architecture_2  |  Training CNN_bn128
+========================================
+Epoch   1/30 | Train: 0.00913 | Test: 0.00398
+Epoch   2/30 | Train: 0.00203 | Test: 0.00231
+Epoch   3/30 | Train: 0.00158 | Test: 0.00140
+Epoch   4/30 | Train: 0.00131 | Test: 0.00135
+Epoch   5/30 | Train: 0.00116 | Test: 0.00143
+Epoch   6/30 | Train: 0.00105 | Test: 0.00099
+Epoch   7/30 | Train: 0.00094 | Test: 0.00098
+Epoch   8/30 | Train: 0.00085 | Test: 0.00126
+Epoch   9/30 | Train: 0.00077 | Test: 0.00084
+Epoch  10/30 | Train: 0.00072 | Test: 0.00094
+Epoch  11/30 | Train: 0.00066 | Test: 0.00082
+Epoch  12/30 | Train: 0.00062 | Test: 0.00091
+Epoch  13/30 | Train: 0.00059 | Test: 0.00074
+Epoch  14/30 | Train: 0.00056 | Test: 0.00061
+Epoch  15/30 | Train: 0.00053 | Test: 0.00058
+Epoch  16/30 | Train: 0.00050 | Test: 0.00062
+Epoch  17/30 | Train: 0.00049 | Test: 0.00052
+Epoch  18/30 | Train: 0.00047 | Test: 0.00058
+Epoch  19/30 | Train: 0.00046 | Test: 0.00051
+Epoch  20/30 | Train: 0.00045 | Test: 0.00051
+Epoch  21/30 | Train: 0.00043 | Test: 0.00044
+Epoch  22/30 | Train: 0.00042 | Test: 0.00044
+Epoch  23/30 | Train: 0.00041 | Test: 0.00056
+Epoch  24/30 | Train: 0.00040 | Test: 0.00046
+Epoch  25/30 | Train: 0.00039 | Test: 0.00061
+Epoch  26/30 | Train: 0.00040 | Test: 0.00045
+Epoch  27/30 | Train: 0.00038 | Test: 0.00042
+Epoch  28/30 | Train: 0.00037 | Test: 0.00053
+Epoch  29/30 | Train: 0.00037 | Test: 0.00053
+Epoch  30/30 | Train: 0.00036 | Test: 0.00058
+Saved: plots\architecture_2\CNN_bn128_loss.png
+Saved: plots\architecture_2\CNN_bn128_recon.png
+Saved: plots\architecture_2\CNN_bn128_error_heatmap.png
+Saved: plots\architecture_2\CNN_bn128_latent_ops.png
+
+========================================
+architecture_2  |  Training ANN_bn256
+========================================
+Epoch   1/30 | Train: 0.03745 | Test: 0.02390
+Epoch   2/30 | Train: 0.02728 | Test: 0.02030
+Epoch   3/30 | Train: 0.02492 | Test: 0.01850
+Epoch   4/30 | Train: 0.02357 | Test: 0.01683
+Epoch   5/30 | Train: 0.02265 | Test: 0.01583
+Epoch   6/30 | Train: 0.02198 | Test: 0.01540
+Epoch   7/30 | Train: 0.02144 | Test: 0.01500
+Epoch   8/30 | Train: 0.02106 | Test: 0.01472
+Epoch   9/30 | Train: 0.02073 | Test: 0.01411
+Epoch  10/30 | Train: 0.02045 | Test: 0.01371
+Epoch  11/30 | Train: 0.02024 | Test: 0.01411
+Epoch  12/30 | Train: 0.02000 | Test: 0.01382
+Epoch  13/30 | Train: 0.01977 | Test: 0.01343
+Epoch  14/30 | Train: 0.01957 | Test: 0.01275
+Epoch  15/30 | Train: 0.01939 | Test: 0.01283
+Epoch  16/30 | Train: 0.01922 | Test: 0.01263
+Epoch  17/30 | Train: 0.01912 | Test: 0.01278
+Epoch  18/30 | Train: 0.01900 | Test: 0.01263
+Epoch  19/30 | Train: 0.01884 | Test: 0.01233
+Epoch  20/30 | Train: 0.01876 | Test: 0.01254
+Epoch  21/30 | Train: 0.01865 | Test: 0.01251
+Epoch  22/30 | Train: 0.01854 | Test: 0.01210
+Epoch  23/30 | Train: 0.01844 | Test: 0.01195
+Epoch  24/30 | Train: 0.01835 | Test: 0.01200
+Epoch  25/30 | Train: 0.01827 | Test: 0.01249
+Epoch  26/30 | Train: 0.01818 | Test: 0.01221
+Epoch  27/30 | Train: 0.01813 | Test: 0.01172
+Epoch  28/30 | Train: 0.01805 | Test: 0.01176
+Epoch  29/30 | Train: 0.01793 | Test: 0.01164
+Epoch  30/30 | Train: 0.01789 | Test: 0.01157
+Saved: plots\architecture_2\ANN_bn256_loss.png
+Saved: plots\architecture_2\ANN_bn256_recon.png
+Saved: plots\architecture_2\ANN_bn256_error_heatmap.png
+Saved: plots\architecture_2\ANN_bn256_latent_ops.png
+
+========================================
+architecture_2  |  Training CNN_bn256
+========================================
+Epoch   1/30 | Train: 0.00910 | Test: 0.00244
+Epoch   2/30 | Train: 0.00194 | Test: 0.00162
+Epoch   3/30 | Train: 0.00147 | Test: 0.00128
+Epoch   4/30 | Train: 0.00119 | Test: 0.00106
+Epoch   5/30 | Train: 0.00105 | Test: 0.00114
+Epoch   6/30 | Train: 0.00093 | Test: 0.00081
+Epoch   7/30 | Train: 0.00085 | Test: 0.00087
+Epoch   8/30 | Train: 0.00077 | Test: 0.00095
+Epoch   9/30 | Train: 0.00071 | Test: 0.00073
+Epoch  10/30 | Train: 0.00067 | Test: 0.00080
+Epoch  11/30 | Train: 0.00060 | Test: 0.00066
+Epoch  12/30 | Train: 0.00057 | Test: 0.00055
+Epoch  13/30 | Train: 0.00053 | Test: 0.00058
+Epoch  14/30 | Train: 0.00050 | Test: 0.00055
+Epoch  15/30 | Train: 0.00047 | Test: 0.00086
+Epoch  16/30 | Train: 0.00045 | Test: 0.00068
+Epoch  17/30 | Train: 0.00043 | Test: 0.00051
+Epoch  18/30 | Train: 0.00040 | Test: 0.00051
+Epoch  19/30 | Train: 0.00039 | Test: 0.00045
+Epoch  20/30 | Train: 0.00038 | Test: 0.00038
+Epoch  21/30 | Train: 0.00036 | Test: 0.00042
+Epoch  22/30 | Train: 0.00035 | Test: 0.00038
+Epoch  23/30 | Train: 0.00034 | Test: 0.00042
+Epoch  24/30 | Train: 0.00033 | Test: 0.00048
+Epoch  25/30 | Train: 0.00031 | Test: 0.00036
+Epoch  26/30 | Train: 0.00030 | Test: 0.00034
+Epoch  27/30 | Train: 0.00030 | Test: 0.00034
+Epoch  28/30 | Train: 0.00029 | Test: 0.00032
+Epoch  29/30 | Train: 0.00028 | Test: 0.00075
+Epoch  30/30 | Train: 0.00027 | Test: 0.00031
+Saved: plots\architecture_2\CNN_bn256_loss.png
+Saved: plots\architecture_2\CNN_bn256_recon.png
+Saved: plots\architecture_2\CNN_bn256_error_heatmap.png
+Saved: plots\architecture_2\CNN_bn256_latent_ops.png
+Saved: plots\architecture_2\ANN_bottleneck_comparison.png
+Saved: plots\architecture_2\CNN_bottleneck_comparison.png
+Saved: plots\architecture_2\ANN_vs_CNN_final_loss.png
+Saved: plots\architecture_2\all_test_curves.png
+
+All plots for architecture_2 saved to plots\architecture_2/
